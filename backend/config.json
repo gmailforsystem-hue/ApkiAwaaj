@@ -1,0 +1,10 @@
+{
+ "e5": {
+  "intent_accept": 0.899,
+  "intent_margin": 0.015,
+  "station_floor": 0.851,
+  "station_accept": 0.852,
+  "station_margin": 0.01,
+  "calibrated": true
+ }
+}
