@@ -12,6 +12,13 @@ uvicorn app:app --port 8000              # open http://localhost:8000 in Chrome
 ```
 Offline / no model: it starts in **degraded mode** (spelling-only matching, banner shown). Force it with `APKI_FORCE_FALLBACK=1`.
 
+## Run with Docker
+Install Docker Desktop, then run this from the project root:
+```bash
+docker compose up --build
+```
+Open http://localhost:8000. The Compose setup binds the app to `0.0.0.0:8000` inside the container and publishes port `8000` on your computer. It uses the safe fallback by default, so the screen and simulated booking flow work without API keys, a `.env` file, or a model download. The fallback matches spelling variants only; it is not semantic NLU. To use E5, install the full `requirements.txt` dependencies and model, then set `APKI_FORCE_FALLBACK=0` in the shell environment before starting. Never commit `.env`.
+
 ## Layout
 - `backend/embedder.py` model loading (once) + degraded fallback · `matcher.py` index, `query:`/`passage:` prefixes, cosine, cached embeddings, confidence decisions
 - `backend/engine.py` dialogue, slot filling, route/passenger rules, confirmation gate · `data.py` intents + stations + sample lines

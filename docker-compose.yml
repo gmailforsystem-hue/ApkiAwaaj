@@ -1,0 +1,10 @@
+services:
+  apkiawaaj:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    environment:
+      APKI_FORCE_FALLBACK: ${APKI_FORCE_FALLBACK:-1}
+    restart: unless-stopped
