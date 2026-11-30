@@ -1,0 +1,56 @@
+{"text": "Main Kanpur jaana chahta hoon", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "Kanpur ka ticket de do", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "I would like a ticket to Agra", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "Get me a ticket for Jaipur", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "मुझे जयपुर का टिकट दीजिए", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "Patna ke liye ek ticket chahiye", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "Varanasi jaane ka ticket banana hai", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "Delhi se Kanpur ka ticket", "intent": "BOOK_UNRESERVED_TICKET"}
+{"text": "Platform ticket lena hai", "intent": "BOOK_PLATFORM_TICKET"}
+{"text": "Can I get a platform ticket", "intent": "BOOK_PLATFORM_TICKET"}
+{"text": "मुझे एक प्लेटफॉर्म टिकट दीजिए", "intent": "BOOK_PLATFORM_TICKET"}
+{"text": "Platform ka ticket banao", "intent": "BOOK_PLATFORM_TICKET"}
+{"text": "Starting station badalna hai", "intent": "CHANGE_SOURCE"}
+{"text": "I want to change where I start from", "intent": "CHANGE_SOURCE"}
+{"text": "Agra se start karna hai", "intent": "CHANGE_SOURCE"}
+{"text": "शुरुआती स्टेशन बदलो", "intent": "CHANGE_SOURCE"}
+{"text": "Mujhe destination change karni hai", "intent": "CHANGE_DESTINATION"}
+{"text": "Please change my destination", "intent": "CHANGE_DESTINATION"}
+{"text": "Lucknow nahi Agra jana hai", "intent": "CHANGE_DESTINATION"}
+{"text": "मंज़िल बदलनी है", "intent": "CHANGE_DESTINATION"}
+{"text": "Hum char log hain", "intent": "CHANGE_PASSENGER_COUNT"}
+{"text": "There will be three passengers", "intent": "CHANGE_PASSENGER_COUNT"}
+{"text": "पांच टिकट चाहिए", "intent": "CHANGE_PASSENGER_COUNT"}
+{"text": "Passengers ki sankhya badal do", "intent": "CHANGE_PASSENGER_COUNT"}
+{"text": "Ticket ka type badalna hai", "intent": "CHANGE_TICKET_TYPE"}
+{"text": "I want a different ticket type", "intent": "CHANGE_TICKET_TYPE"}
+{"text": "टिकट का प्रकार बदलना है", "intent": "CHANGE_TICKET_TYPE"}
+{"text": "Haan theek hai", "intent": "CONFIRM_BOOKING"}
+{"text": "Yes that's right", "intent": "CONFIRM_BOOKING"}
+{"text": "Ji bilkul confirm", "intent": "CONFIRM_BOOKING"}
+{"text": "हाँ सही है", "intent": "CONFIRM_BOOKING"}
+{"text": "Okay confirm", "intent": "CONFIRM_BOOKING"}
+{"text": "Nahi nahi galat hai", "intent": "REJECT_BOOKING"}
+{"text": "No that is incorrect", "intent": "REJECT_BOOKING"}
+{"text": "नहीं ये गलत है", "intent": "REJECT_BOOKING"}
+{"text": "Mat karo confirm", "intent": "REJECT_BOOKING"}
+{"text": "Mujhe booking cancel karni hai", "intent": "CANCEL_BOOKING"}
+{"text": "Please cancel this", "intent": "CANCEL_BOOKING"}
+{"text": "बुकिंग कैंसिल करो", "intent": "CANCEL_BOOKING"}
+{"text": "Cancel the whole thing", "intent": "CANCEL_BOOKING"}
+{"text": "Ruko zara", "intent": "PAUSE_CONVERSATION"}
+{"text": "Give me a second", "intent": "PAUSE_CONVERSATION"}
+{"text": "ज़रा रुकिए", "intent": "PAUSE_CONVERSATION"}
+{"text": "Ek baar aur batao", "intent": "REPEAT_RESPONSE"}
+{"text": "Could you repeat", "intent": "REPEAT_RESPONSE"}
+{"text": "दोबारा बोलो", "intent": "REPEAT_RESPONSE"}
+{"text": "Sab kuch dobara shuru karo", "intent": "RESTART_BOOKING"}
+{"text": "Let's start from the beginning", "intent": "RESTART_BOOKING"}
+{"text": "नए सिरे से शुरू करो", "intent": "RESTART_BOOKING"}
+{"text": "Kiraya kitna hoga", "intent": "ASK_FARE"}
+{"text": "What's the price of the ticket", "intent": "ASK_FARE"}
+{"text": "किराया बताओ", "intent": "ASK_FARE"}
+{"text": "Ticket ke kitne paise", "intent": "ASK_FARE"}
+{"text": "Booking ka status kya hai", "intent": "ASK_STATUS"}
+{"text": "Where are we in the booking", "intent": "ASK_STATUS"}
+{"text": "अभी तक क्या भरा है", "intent": "ASK_STATUS"}

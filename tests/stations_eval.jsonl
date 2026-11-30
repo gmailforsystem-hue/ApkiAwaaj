@@ -1,0 +1,42 @@
+{"text": "Lucknow jana hai", "codes": ["LKO", "LJN"], "ambiguous": true}
+{"text": "lakhnau ka ticket", "codes": ["LKO", "LJN"], "ambiguous": true}
+{"text": "लखनऊ चारबाग", "codes": ["LKO"], "ambiguous": false}
+{"text": "Lucknow Junction", "codes": ["LJN"], "ambiguous": false}
+{"text": "charbagh jaana hai", "codes": ["LKO"], "ambiguous": false}
+{"text": "Delhi se Agra", "codes": ["NDLS", "DLI", "NZM"], "ambiguous": true}
+{"text": "Nizamuddin ka ticket", "codes": ["NZM"], "ambiguous": false}
+{"text": "purani dilli se", "codes": ["DLI"], "ambiguous": false}
+{"text": "Kanpur jana hai", "codes": ["CNB"], "ambiguous": false}
+{"text": "kaanpur ka ticket", "codes": ["CNB"], "ambiguous": false}
+{"text": "Banaras jana hai", "codes": ["BSB"], "ambiguous": false}
+{"text": "Kashi ka ticket", "codes": ["BSB"], "ambiguous": false}
+{"text": "Allahabad ka ticket", "codes": ["PRYJ"], "ambiguous": false}
+{"text": "illahabad jaana hai", "codes": ["PRYJ"], "ambiguous": false}
+{"text": "Jaipur ka ticket", "codes": ["JP"], "ambiguous": false}
+{"text": "jaypur jana hai", "codes": ["JP"], "ambiguous": false}
+{"text": "Patana ka ticket", "codes": ["PNBE"], "ambiguous": false}
+{"text": "aagra jaana hai", "codes": ["AGC"], "ambiguous": false}
+{"text": "I want to go to Agra Cantt", "codes": ["AGC"], "ambiguous": false}
+{"text": "Nai dilli station", "codes": ["NDLS"], "ambiguous": false}
+{"text": "lukhnow ka ticket", "codes": ["LKO", "LJN"], "ambiguous": true}
+{"text": "kanpoor jana hai", "codes": ["CNB"], "ambiguous": false}
+{"text": "jaipoor ka ticket", "codes": ["JP"], "ambiguous": false}
+{"text": "benaras jana hai", "codes": ["BSB"], "ambiguous": false}
+{"text": "prayag raj jaana hai", "codes": ["PRYJ"], "ambiguous": false}
+{"text": "waranasi ka ticket", "codes": ["BSB"], "ambiguous": false}
+{"text": "patna jn", "codes": ["PNBE"], "ambiguous": false}
+{"text": "agraa cantt", "codes": ["AGC"], "ambiguous": false}
+{"text": "kanpur centrel", "codes": ["CNB"], "ambiguous": false}
+{"text": "nizamudin", "codes": ["NZM"], "ambiguous": false}
+{"text": "lakhnow charbag", "codes": ["LKO"], "ambiguous": false}
+{"text": "varanasi junction ka ticket", "codes": ["BSB"], "ambiguous": false}
+{"text": "Etawah jana hai", "codes": [], "negative": true}
+{"text": "Gwalior ka ticket", "codes": [], "negative": true}
+{"text": "Bhopal jaana hai", "codes": [], "negative": true}
+{"text": "Mumbai ka ticket", "codes": [], "negative": true}
+{"text": "Chennai jana hai", "codes": [], "negative": true}
+{"text": "इटावा का टिकट", "codes": [], "negative": true}
+{"text": "Ahmedabad jana hai", "codes": [], "negative": true}
+{"text": "Pune ka ticket", "codes": [], "negative": true}
+{"text": "Jhansi jaana hai", "codes": [], "negative": true}
+{"text": "Dehradun ka ticket", "codes": [], "negative": true}
